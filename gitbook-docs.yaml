@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: ChillDevs-Resource-Wiki
+  structure:
+    - type: space
+      key: chilldevs-resource-wiki
+      title: ChillDevs-Resource-Wiki
+      path: chilldevs-resource-wiki
+      default: true
+      content:
+        directory: ./
